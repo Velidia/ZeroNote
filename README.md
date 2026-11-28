@@ -1,4 +1,4 @@
-# Notes Keep Local
+# ZeroNote
 
 A modern, native Android notes application built using **Kotlin** and **Jetpack Compose**. This app provides a fully local, privacy-first note-taking experience with an architecture specifically designed to replicate and match Google Keep's rich data structures.
 
