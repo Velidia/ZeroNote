@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/play-store/icon-512.png" width="128" alt="ZeroNote logo">
+</p>
+
 # ZeroNote
 
 Formerly **Note-app**.
