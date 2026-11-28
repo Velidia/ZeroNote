@@ -22,7 +22,7 @@ class NotesScreenshotTest {
 
   @Test
   fun theme_screenshot() {
-    composeTestRule.setContent { MyApplicationTheme { Text("ZeroNote 2.0.1") } }
+    composeTestRule.setContent { MyApplicationTheme { Text("ZeroNote 1.0") } }
 
     composeTestRule.onRoot().captureRoboImage(filePath = "src/test/screenshots/greeting.png")
   }
